@@ -71,7 +71,7 @@ Pour commencer avec les projets Insight Ray, suivez les étapes générales ci-d
 
 1. **Clonez le dépôt :**
    ```bash
-   git clone https://github.com/votre_utilisateur/InsightRay.git
+   git clone https://github.com/AM1N8/InsightRay.git
    cd InsightRay
    ```
 
